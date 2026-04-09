@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    background-color: rgb(194, 156, 157);
+}
+
+body {
+    font-family: sans-serif;
+    padding: 0 15px;
+    color: rgb(63, 47, 155);
+}
+
+
+/* Header */
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+
+/* Navigation */
+
+.navbar {
+    background-color: rgb(180, 196, 202);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 15px;
+    margin-top: 15px;
+}
+
+
+/* text decoration */
+
+.nav-link {
+    color: rgb(29, 94, 51);
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.logo {
+    max-width: 100px;
+    height: auto;
+}
+
+.index-img {
+    width: 300PX;
+    height: auto;
+}
+
+.flex-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #cccccc;
+}
+
+.btn {
+    display: block;
+    width: 20%;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #eb4757;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    background: color #7e687e;
+}
+
+
+/** page title or head **/
+
+.page-header {
+    background-color: darkcyan;
+    color: rgb(1, 2, 8);
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.centre-img {
+    display: block;
+    margin: 15px auto;
+}
