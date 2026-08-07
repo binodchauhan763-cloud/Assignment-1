@@ -1,0 +1,410 @@
+:root {
+  font-family: Inter, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #d9e4ec;
+  background:
+    radial-gradient(circle at top, rgba(154, 19, 19, 0.18), transparent 32%),
+    linear-gradient(180deg, #091119 0%, #05080d 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.app-shell {
+  width: min(1200px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+}
+
+.hero-panel,
+.control-panel,
+.record-list,
+.record-detail,
+.operation-card,
+.stat-card {
+  background: rgba(9, 17, 25, 0.86);
+  border: 1px solid rgba(127, 146, 164, 0.18);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+.hero-panel {
+  border-radius: 28px;
+  padding: 1.5rem;
+}
+
+.topbar,
+.hero-grid,
+.filters,
+.workspace-grid,
+.operations-grid,
+.stat-grid,
+.detail-badges,
+.record-card-top,
+.badge-row {
+  display: grid;
+  gap: 1rem;
+}
+
+.topbar {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  margin-bottom: 2rem;
+}
+
+.eyebrow,
+.hero-kicker,
+.card-label,
+.record-id {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #8aa4b6;
+  font-size: 0.78rem;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: #f8fbff;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 4vw, 3.75rem);
+  line-height: 1;
+  margin-top: 0.35rem;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  line-height: 1.1;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 0.75rem;
+}
+
+.nav-links a,
+.secondary-button,
+.primary-button,
+.select-field select,
+.search-field input {
+  border-radius: 999px;
+  border: 1px solid rgba(127, 146, 164, 0.22);
+}
+
+.nav-links a {
+  padding: 0.8rem 1rem;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.hero-grid {
+  grid-template-columns: 1.7fr 1fr;
+  align-items: stretch;
+}
+
+.hero-copy,
+.hero-card,
+.record-detail,
+.operation-card {
+  padding: 1.5rem;
+}
+
+.hero-text,
+.detail-summary,
+.info-section p,
+.operation-card p,
+.record-card p,
+.hero-card p {
+  color: #bfd0dc;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 0.95rem 1.25rem;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #c42424, #7d1111);
+  color: #fff;
+}
+
+.secondary-button {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.hero-card {
+  border-radius: 24px;
+  background:
+    linear-gradient(180deg, rgba(196, 36, 36, 0.18), rgba(9, 17, 25, 0.5)),
+    rgba(255, 255, 255, 0.02);
+}
+
+.badge-row,
+.detail-badges {
+  grid-template-columns: repeat(auto-fit, minmax(160px, max-content));
+  margin-top: 1rem;
+}
+
+.badge {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 2.4rem;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.badge-safe {
+  background: rgba(51, 201, 138, 0.16);
+  color: #8df1be;
+}
+
+.badge-euclid {
+  background: rgba(255, 170, 0, 0.18);
+  color: #ffd37a;
+}
+
+.badge-neutral {
+  background: rgba(138, 164, 182, 0.16);
+  color: #d6e2ea;
+}
+
+.stat-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1.5rem;
+}
+
+.stat-card {
+  border-radius: 20px;
+  padding: 1.1rem 1.2rem;
+}
+
+.stat-card strong {
+  display: block;
+  color: #fff;
+  font-size: 1.8rem;
+  margin-bottom: 0.3rem;
+}
+
+.content-shell {
+  margin-top: 1.5rem;
+}
+
+.control-panel {
+  border-radius: 24px;
+  padding: 1.5rem;
+}
+
+.filters {
+  grid-template-columns: minmax(0, 1fr) 180px;
+  margin-top: 1.25rem;
+}
+
+.search-field input,
+.select-field select {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  color: #f8fbff;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.workspace-grid {
+  grid-template-columns: minmax(320px, 390px) minmax(0, 1fr);
+  align-items: start;
+  margin-top: 1.5rem;
+}
+
+.record-list,
+.record-detail {
+  border-radius: 24px;
+}
+
+.record-list {
+  padding: 1rem;
+  display: grid;
+  gap: 0.9rem;
+  max-height: 950px;
+  overflow: auto;
+}
+
+.record-card {
+  width: 100%;
+  text-align: left;
+  padding: 1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(127, 146, 164, 0.14);
+  background: rgba(255, 255, 255, 0.025);
+  color: inherit;
+}
+
+.record-card-active {
+  border-color: rgba(196, 36, 36, 0.6);
+  background: rgba(196, 36, 36, 0.12);
+}
+
+.record-detail {
+  min-height: 100%;
+}
+
+.detail-header {
+  display: grid;
+  gap: 1rem;
+}
+
+.detail-image {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  margin: 1.5rem 0;
+  border-radius: 20px;
+  border: 1px solid rgba(127, 146, 164, 0.12);
+}
+
+.detail-image-placeholder {
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(135deg, rgba(196, 36, 36, 0.22), rgba(138, 164, 182, 0.08));
+  color: #f8fbff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.section-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.info-section {
+  padding: 1.2rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(127, 146, 164, 0.12);
+}
+
+.info-section h3 {
+  margin-bottom: 0.75rem;
+}
+
+.info-section p + p {
+  margin-top: 0.9rem;
+}
+
+.empty-state {
+  padding: 1.2rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.operations-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 1.5rem;
+}
+
+.operation-card {
+  border-radius: 24px;
+}
+
+@media (max-width: 900px) {
+  .topbar,
+  .hero-grid,
+  .workspace-grid,
+  .operations-grid,
+  .filters,
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    justify-content: start;
+  }
+
+  .app-shell {
+    width: min(100% - 1rem, 1200px);
+    padding-top: 0.5rem;
+  }
+
+  .hero-panel,
+  .control-panel,
+  .record-detail,
+  .hero-card,
+  .operation-card {
+    padding: 1.1rem;
+  }
+}
